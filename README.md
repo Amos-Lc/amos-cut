@@ -2,7 +2,7 @@
 
 ## 下载 AMOS 剪辑台
 
-**[下载 Windows 64 位安装包（0.9.39）](https://github.com/Amos-Lc/amos-cut/releases/download/v0.9.39/AMOS-Cut-0.9.39-Setup-x64.exe)**
+**[下载 Windows 64 位安装包（0.9.40）](https://github.com/Amos-Lc/amos-cut/releases/download/v0.9.40/AMOS-Cut-0.9.40-Setup-x64.exe)**
 
 [发行说明与 SHA-256 校验](https://github.com/Amos-Lc/amos-cut/releases/latest)
 
