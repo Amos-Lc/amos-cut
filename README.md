@@ -6,7 +6,7 @@
 
 在 **Assets（发行附件）** 中下载 `AMOS-Cut-<版本号>-Setup-x64.exe` 和 `SHA256SUMS.txt`。确认安装包的 SHA-256 与校验文件中的记录一致后，运行 `.exe` 完成安装。
 
-仓库里的文档和示例不包含客户端。安装客户端无需克隆仓库，请跳过 **Code → Download ZIP** 和 **Source code**。
+**Code → Download ZIP** 和 **Source code** 提供的是仓库源码压缩包，里面不含 Windows 客户端安装程序，无法代替上面的 `.exe` 完整安装包。
 
 ### 让智能体帮你安装
 
