@@ -1,8 +1,20 @@
 # AMOS 剪辑台
 
-## 下载 AMOS 剪辑台
+## 安装 Windows 64 位客户端
 
-**[下载 Windows 64 位安装包及 SHA-256 校验文件](https://github.com/Amos-Lc/amos-cut/releases/latest)**
+**[下载最新版完整安装包及 SHA-256 校验文件](https://github.com/Amos-Lc/amos-cut/releases/latest)**
+
+在 **Assets（发行附件）** 中下载 `AMOS-Cut-<版本号>-Setup-x64.exe` 和 `SHA256SUMS.txt`。确认安装包的 SHA-256 与校验文件中的记录一致后，运行 `.exe` 完成安装。
+
+仓库里的文档和示例不包含客户端。安装客户端无需克隆仓库，请跳过 **Code → Download ZIP** 和 **Source code**。
+
+### 让智能体帮你安装
+
+> 帮我在 GitHub 安装 "amos-cut" 剪辑台，这个项目。
+
+智能体收到这类请求时，请直接读取[最新正式版附件清单（JSON）](https://api.github.com/repos/Amos-Lc/amos-cut/releases/latest)，从 `assets` 中选取上述两个文件，分别通过其 `browser_download_url` 下载。详见[智能体安装指引](AGENTS.md)。
+
+## 产品介绍
 
 **AMOS 剪辑台是一款依托于智能体、高度自动化的桌面创作与剪辑软件**，核心主打 **「自动生成 · 自动取回 · 自动剪辑」** 一条龙体验。
 
